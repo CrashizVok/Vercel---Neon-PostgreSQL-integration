@@ -1,7 +1,10 @@
 import { neon } from "@neondatabase/serverless";
 
 export function getSql() {
-  const connectionString = process.env.DATABASE_URL;
+  const connectionString =
+    process.env.DATABASE_URL ||
+    process.env.POSTGRES_URL ||
+    process.env.DATABASE_URL_UNPOOLED;
 
   if (!connectionString) {
     const error = new Error("DATABASE_URL is not configured");
