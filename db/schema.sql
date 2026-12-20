@@ -14,7 +14,7 @@ CREATE TABLE IF NOT EXISTS conversations (
     id BIGINT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     user_id BIGINT NOT NULL,
     title VARCHAR(200) NOT NULL DEFAULT 'Új beszélgetés',
-    model VARCHAR(100) NOT NULL DEFAULT 'meta-llama/llama-3.3-70b-instruct',
+    model VARCHAR(100) NOT NULL DEFAULT 'openrouter/free',
     created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
     updated_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
 

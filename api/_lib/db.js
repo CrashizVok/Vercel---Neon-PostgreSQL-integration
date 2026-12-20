@@ -72,14 +72,6 @@ export function deriveTitle(message) {
   return singleLine.length > 80 ? `${singleLine.slice(0, 77)}...` : singleLine;
 }
 
-export function normalizeModel(value) {
-  const fallback =
-    process.env.OPENROUTER_MODEL || "meta-llama/llama-3.3-70b-instruct";
-
-  if (typeof value !== "string") {
-    return fallback;
-  }
-
-  const trimmed = value.trim();
-  return trimmed ? trimmed.slice(0, 100) : fallback;
+export function normalizeModel() {
+  return "openrouter/free";
 }

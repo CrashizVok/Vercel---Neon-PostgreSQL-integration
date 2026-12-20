@@ -2,7 +2,7 @@ import React from "react";
 import ReactMarkdown from "react-markdown";
 import "./App.css";
 
-const DEFAULT_MODEL = "meta-llama/llama-3.3-70b-instruct";
+const DEFAULT_MODEL = "openrouter/free";
 
 function upsertConversation(conversations, conversation) {
 	return [conversation, ...conversations.filter((item) => item.id !== conversation.id)];
